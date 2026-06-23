@@ -1,0 +1,6 @@
+{
+  "name": "Saryo Suifuan",
+  "description": "茶寮 翠風庵 (Saryo Suifuan) - 京都嵐山の静寂に佇む、伝統と洗練が調和したモダン旅館＆茶寮の体験サイト。日本語、英語、インドネシア語に対応。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

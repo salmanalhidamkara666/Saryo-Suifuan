@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Noto Serif JP", serif;
+  --font-mono: "Fira Code", monospace;
+
+  --color-brand-charcoal: #2d2d2d;
+  --color-brand-sand: #fcfaf7;
+  --color-brand-moss: #5a5a40;
+  --color-brand-gold: #8a817c;
+  --color-brand-cream: #e5e0d8;
+  --color-brand-bark: #302c28;
+}
+
+body {
+  background-color: var(--color-brand-sand);
+  color: var(--color-brand-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Beautiful custom Japanese-style scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f7f3eb;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5ba9e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a39578;
+}
+
+/* Clean utility focusing style */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--color-brand-gold);
+}
